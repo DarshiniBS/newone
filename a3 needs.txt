@@ -1,0 +1,106 @@
+Here are the direct executable Jenkins batch commands for different file types (Python, Java, TXT, Node, etc.).
+You can copy–paste them directly into "Execute Windows batch command".
+
+
+---
+
+✅ 1. Python File
+
+Use full path to python.exe:
+
+C:\Users\amogh\AppData\Local\Programs\Python\Python313\python.exe demo.py
+
+For any Python file:
+
+C:\Users\amogh\AppData\Local\Programs\Python\Python313\python.exe <filename>.py
+
+
+---
+
+✅ 2. Java Program
+
+Compile:
+
+javac MyProgram.java
+
+Run:
+
+java MyProgram
+
+If your file name is demo.java:
+
+javac demo.java
+java demo
+
+
+---
+
+✅ 3. Text File (TXT)
+
+To display content:
+
+type file.txt
+
+To create a file:
+
+echo Hello World > file.txt
+
+
+---
+
+✅ 4. Batch File (.bat)
+
+Just call it:
+
+myfile.bat
+
+or full path:
+
+C:\path\to\script.bat
+
+
+---
+
+✅ 5. Node.js File (JavaScript)
+
+Run .js file:
+
+node file.js
+
+
+---
+
+✅ 6. PowerShell Script (.ps1)
+
+powershell -ExecutionPolicy Bypass -File script.ps1
+
+
+---
+
+✅ 7. C Program
+
+Compile:
+
+gcc program.c -o program.exe
+
+Run:
+
+program.exe
+
+
+---
+
+✅ 8. C++ Program
+
+Compile:
+
+g++ program.cpp -o program.exe
+
+Run:
+
+program.exe
+
+
+---
+
+🔥 If you want, I can generate one single Jenkinsfile that automatically runs Python/Java/Node depending on the file type.
